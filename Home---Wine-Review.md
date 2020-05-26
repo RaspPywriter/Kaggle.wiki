@@ -1,7 +1,7 @@
 This wiki will go over different subjects/code snippets that are used in the wine review. 
 
 Pandas
-1. Initial Analysis 
+1. [[Initial Analysis|Initial-Analysis]]
 
 2. Data Types
 
