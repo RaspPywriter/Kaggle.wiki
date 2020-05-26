@@ -1,0 +1,1 @@
+This page will go through the initial analysis steps, with information about each command. 
