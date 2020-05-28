@@ -14,6 +14,6 @@ Pandas
     a. Groupby
 
 Numpy 
-1. Sum
+1. [[Numpy Sum|Numpy-in-Wine-Analysis]]
 
 
