@@ -1,4 +1,4 @@
 ## Below find all the wikis for the Kaggle projects I have uploaded!
 
-### Wine Review
+### Projects
 [[Wine Review|Home---Wine-Review]]
