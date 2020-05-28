@@ -2,3 +2,5 @@
 
 ### Projects
 [[Wine Review|Home---Wine-Review]]
+
+[[Chicago Crime Statistics|Chicago-Crime-Statistics]]
