@@ -3,6 +3,7 @@ This page will go through the initial analysis steps that were taken in the wine
 ## Package Imports
 Before starting to analyze the data, you will need to import different packages so that you can perform the analysis. Start with the basics:
 import numpy as np
+This will allow you to use NumPy code in your notebook. NumPy is a package for scientific computing in Python. For our purposes, we will be using the np.sum method. 
 import pandas as pd 
 We use the alias of np and pd to make our lives easier (it's better to type two letters than 5 or 6).
 ## Reading in a file
