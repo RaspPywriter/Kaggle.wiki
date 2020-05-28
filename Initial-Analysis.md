@@ -1,4 +1,3 @@
-# Initial Analysis
 This page will go through the initial analysis steps that were taken in the wine reviews analysis. 
 ## Package Imports
 Before starting to analyze the data, you will need to import different packages so that you can perform the analysis. Start with the basics:
