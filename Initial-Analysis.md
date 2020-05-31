@@ -1,5 +1,6 @@
 This page will go through the initial analysis steps that were taken in my Kaggle projects. 
 ### Wine Review, Chicago Crime 
+Both the wine review and Chicago crime projects use the same imports and file types.
 ### Package Imports
 Before starting to analyze the data, you will need to import different packages so that you can perform the analysis. 
 
