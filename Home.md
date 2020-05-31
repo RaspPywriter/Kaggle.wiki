@@ -1,6 +1,19 @@
-## Below find all the wikis for the Kaggle projects I have uploaded!
+## This wiki includes information about the code used in the Kaggle projects I have uploaded!
 
-### Projects
-[[Wine Review|Home-Wine-Review]]
+Pandas
+1. [[Initial Analysis|Wine-Review-Initial-Analysis]]
 
-[[Chicago Crime Statistics|Chicago-Crime-Statistics]]
+2. Data Types
+
+3. Statistics
+
+4. Histograms
+
+5. Query 
+
+    a. Groupby
+
+Numpy 
+1. [[Numpy Sum|Numpy-in-Wine-Analysis]]
+
+
