@@ -1,4 +1,4 @@
-# Wine Analysis
+## Wine Analysis
 This is the page for all the NumPy code I used in the wine analysis.
 
 ### np.sum()
