@@ -26,3 +26,19 @@ You can specify datatypes, this is useful if your columns are labeled as objects
 
 Read more at the official documentation page:
 [pandas csv documentation](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_csv.html)
+
+#### Once the data loads, it's time to gather preliminary information:
+
+So when you load your data, you set a variable (ex: data) --> data = pd.read_csv('path to file'), you can use several methods in initial analysis. 
+
+#### head and tail methods
+
+One important aspect is to see what the data looks like. This will let you see if the data looks as expected, and also to see what you want to return, you might be able to drop some columns. Also, you may see that you need to perform some operations on the data. 
+
+data.head() - defaults to return the first 10 rows of data.
+
+data.tail() - defaults to return the last 10 rows of data.
+
+#### shape method
+
+data.shape will return the number of rows and columns in the dataset.
