@@ -41,5 +41,8 @@ data.tail() - defaults to return the last 10 rows of data.
 
 #### shape method
 
+Determining the shape of the data is very important, you need to know how many rows and columns are in the dataset. This helps in understanding how to approach the data, if there are millions of rows it can make data manipulation very hard, if not impossible.
+
 data.shape will return the number of rows and columns in the dataset.
+
 
