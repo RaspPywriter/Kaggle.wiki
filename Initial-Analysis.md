@@ -42,3 +42,4 @@ data.tail() - defaults to return the last 10 rows of data.
 #### shape method
 
 data.shape will return the number of rows and columns in the dataset.
+
