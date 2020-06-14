@@ -5,9 +5,9 @@ Pandas
 
 2. Data Types
 
-3. Statistics
+3. [[Statistics]]
 
-4. Histograms
+4. [[Histograms]]
 
 5. Query 
 
