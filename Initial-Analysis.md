@@ -19,9 +19,9 @@ Comma-delimited files, so these are files where the values are separated by comm
 pd.read_csv('path to file') --> Since this is a method from pandas, we need to use pd in front of the command so that it is clear we are using a method from the pandas library.
 
 While all we need is the path, there are many optional parameters we can add - 48 to be exact! So I'm not going to go over all of them, but a few that I have used (not in this project but in others):
-#### names
+#### names parameter
 You use this parameter to give names to your columns.
-#### dtype
+#### dtype parameter
 You can specify datatypes, this is useful if your columns are labeled as objects but you want them to numerical. It is good to know you can change the datatypes when reading in the file. This is especially true if you have a huge file, I had one where it could not be read because there were over 100 columns and they were all objects. You can also change from int64 to int8 as another example if the file won't open when you use the read_csv() command. There is more information about pandas datatypes here [[pandas datatypes|pandas-datatypes]].
 
 Read more at the official documentation page:
