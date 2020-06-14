@@ -4,7 +4,7 @@ Before looking at the datatypes used in my projects, I'll show you how to find o
 
 data.dtype - this will tell you the datatype of each column in a dataframe.
 
-data.info() - this gives you information about a dataframe including the index dtype and column dtypes, non-null values and memory usage.
+data.info() - this gives you information about a dataframe including the index dtype and column dtypes, non-null values and memory usage. This method also shows the number of non-null values in each column. we also have the value of rangeindex provided for the index axis
 
 #### int64
 
