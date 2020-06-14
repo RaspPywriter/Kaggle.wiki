@@ -1,5 +1,5 @@
 This page will go through the initial analysis steps that were taken in my Kaggle projects. 
-### Wine Review, Chicago Crime 
+### Wine Review, Chicago Crime, NFL Analysis
 Both the wine review and Chicago crime projects use the same imports and file types.
 ### Package Imports
 Before starting to analyze the data, you will need to import different packages so that you can perform the analysis. 
@@ -44,5 +44,10 @@ data.tail() - defaults to return the last 10 rows of data.
 Determining the shape of the data is very important, you need to know how many rows and columns are in the dataset. This helps in understanding how to approach the data, if there are millions of rows it can make data manipulation very hard, if not impossible.
 
 data.shape will return the number of rows and columns in the dataset.
+
+#### describe() method
+
+data.describe() runs several statistical methods on the dataset: count, mean, standard deviation, minimum value, value at the 25th percentile, value at the 50th percentile, value at the 75th percentile, maximum value.
+
 
 
