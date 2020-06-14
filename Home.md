@@ -3,7 +3,7 @@
 Pandas
 1. [[Initial Analysis|Initial-Analysis]]
 
-2. Data Types
+2. [[Data Types|pandas-datatypes]]
 
 3. [[Statistics]]
 
