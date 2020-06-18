@@ -9,9 +9,7 @@ Pandas
 
 4. [[Histograms]]
 
-5. Query 
-
-    a. Groupby
+5. [[Query]]    
 
 Numpy 
 1. [[Numpy]]
